@@ -51,7 +51,7 @@ const SobreNosotros = () => {
       description: 'Implementación de plataforma digital para seguimiento académico y deportivo.'
     },
     {
-      year: '2025',
+      year: '2026',
       title: 'Presente',
       description: 'Más de 500 atletas activos y 15 disciplinas deportivas disponibles.'
     }
