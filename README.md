@@ -8,16 +8,16 @@ Este es el resultado del segundo sprint (03/03/2026 - 16/03/2026) del proyecto.
 
 ### Funcionalidades implementadas
 
-- ✅ Página Sobre Nosotros con historia, misión, visión y valores
-- ✅ Timeline de historia institucional
-- ✅ Sección de equipo directivo
-- ✅ Página Programas con sistema de tabs interactivos
-- ✅ Programas académicos y deportivos detallados
-- ✅ Página Calendario con eventos institucionales
-- ✅ Filtros de eventos por categoría
-- ✅ Página Atletas con perfiles destacados
-- ✅ Filtros de atletas por deporte
-- ✅ Navegación completa entre 5 páginas funcionales
+- Página Sobre Nosotros con historia, misión, visión y valores
+- Timeline de historia institucional
+- Sección de equipo directivo
+- Página Programas con sistema de tabs interactivos
+- Programas académicos y deportivos detallados
+- Página Calendario con eventos institucionales
+- Filtros de eventos por categoría
+- Página Atletas con perfiles destacados
+- Filtros de atletas por deporte
+- Navegación completa entre 5 páginas funcionales
 
 ---
 
